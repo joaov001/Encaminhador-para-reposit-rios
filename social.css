@@ -1,0 +1,103 @@
+#cont{
+    border-radius: 10px;
+    height: 650px;
+    width: 450px;
+    background-color:  hsl(0, 0%, 12%);
+    display: flex;
+    justify-items: center;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+margin-top: 10%;
+box-shadow: 5px 5px 25px 25px #ff1493 ;
+
+}
+#pgreen{
+    color:  hsl(75, 94%, 57%);
+    margin-bottom: 30px;
+    margin-top: -10px;
+}
+#unico{
+    text-align: center;
+    display: grid;
+    grid-template-rows: 4fr;
+    row-gap: 15px;
+    margin-top: 10px;
+}
+body{
+    background-color:hsl(0, 0%, 8%);
+font-size: 14px;
+display: flex;
+justify-content: center;
+align-items: center;
+}
+h1{
+    color: white;
+    font-family: "Inter", sans-serif;   
+}
+p{
+    font-weight: bolder;
+    color: white;
+    font-family: "Inter", sans-serif;
+}
+
+img{
+    border-radius: 50%;
+    height: 100px;
+    width: 100px;
+    margin-top: 40px;
+}
+.butoon{
+    border-radius: 8px;
+    background-color:hsl(0, 0%, 20%);
+    height: 50px;
+    width: 350px;
+    transition: box-shadow 0.3s ease-out, transform 0.2s ease;
+    margin-bottom: 5px;
+}
+.butoon:hover .black{
+    color: black;
+    font-weight: 10px;
+
+}
+.butoon:hover {background-color:  hsl(75, 94%, 57%); /* colocar a cor  hsl(75, 94%, 57%) ou branca */
+    box-shadow: 1px 1px 15px 10px #ff1493 ;
+    transform: scale(1.1); 
+
+}
+a{
+    text-decoration: none;   
+}
+@media screen and (max-width: 400px) {
+    
+    #cont{
+        border-radius: 10px;
+        height: 610px;
+        width: 310px;
+        box-shadow: none;
+
+    }
+    .butoon{
+        border-radius: 8px;
+        background-color:hsl(0, 0%, 20%);
+        height: 50px;
+        width: 250px;
+        
+    }
+    p{
+        font-size: smaller;
+    }
+    h1{
+        font-size: x-large;
+    }
+    
+img{
+    border-radius: 50%;
+    height: 80px;
+    width: 80px;
+    margin-top: 40px;
+}
+}
+/* verder #52fd00
+#ff1493 */
+
